@@ -8,4 +8,5 @@ A library that provides an embeddable, persistent key-value store for fast stora
 #google 开源的产品介绍
 * [Google google/protobuf](https://github.com/google/protobuf)  
 * [google/flatbuffers](https://github.com/google/flatbuffers)
+* [highwayhash](https://github.com/google/highwayhash)
 
